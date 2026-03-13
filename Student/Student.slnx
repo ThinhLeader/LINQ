@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="../Bai10/Bai10.csproj" Id="6c5e9201-a2fd-4564-bef9-1114cc8948b8" />
+  <Project Path="../Bai11/Bai11.csproj" Id="c7378a33-0d67-44d1-a17f-8f2183ca8853" />
+  <Project Path="../Bai12/Bai12.csproj" Id="74b6f7b9-c6ce-45fb-8e55-49c4714822a2" />
+  <Project Path="../Bai13/Bai13.csproj" Id="92b93d17-494d-4059-ae64-6db692f6141b" />
+  <Project Path="../Bai14/Bai14.csproj" Id="e8a45116-5f6c-4bac-bcb7-4e856c5a5a4b" />
+  <Project Path="../Bai15/Bai15.csproj" Id="dc99b5e6-2f1c-40d4-bb30-da3254a4ad65" />
+  <Project Path="../Bai16/Bai16.csproj" Id="e7913434-5f8a-4794-9f65-6b745219ed7e" />
+  <Project Path="../Bai17/Bai17.csproj" Id="8fe6375b-74f8-4ff1-b920-e29d7a9436f2" />
+  <Project Path="../Bai18/Bai18.csproj" Id="c053a635-045e-42b9-8270-ec41e56fe4b4" />
+  <Project Path="../Bai19/Bai19.csproj" Id="f72865e6-ba90-4a22-80de-d281f5ec66a0" />
+  <Project Path="../Bai20/Bai20.csproj" Id="4e734f12-8dec-4b3b-8e3e-57e3494ab4cf" />
+  <Project Path="../Bai8/Bai8.csproj" Id="a552f000-aa33-4514-be45-144556c8c72f" />
+  <Project Path="../Bai9/Bai9.csproj" Id="af8f116e-b6d2-4017-9453-6e8501c31452" />
+  <Project Path="Student.csproj" Id="ac9428ac-2486-43bc-bd16-a4adf3b571bc" />
+</Solution>

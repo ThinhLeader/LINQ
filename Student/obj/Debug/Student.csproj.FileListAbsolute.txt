@@ -1,0 +1,7 @@
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Student\obj\Debug\Student.csproj.AssemblyReference.cache
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Student\obj\Debug\Student.csproj.CoreCompileInputs.cache
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Student\bin\Debug\Student.dll.config
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Student\bin\Debug\Student.dll
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Student\bin\Debug\Student.pdb
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Student\obj\Debug\Student.dll
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Student\obj\Debug\Student.pdb
