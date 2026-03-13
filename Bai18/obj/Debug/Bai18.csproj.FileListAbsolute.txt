@@ -1,0 +1,11 @@
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\bin\Debug\Bai18.exe.config
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\bin\Debug\Bai18.exe
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\bin\Debug\Bai18.pdb
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\bin\Debug\Student.dll
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\bin\Debug\Student.pdb
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\bin\Debug\Student.dll.config
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\obj\Debug\Bai18.csproj.AssemblyReference.cache
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\obj\Debug\Bai18.csproj.CoreCompileInputs.cache
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\obj\Debug\Bai18.csproj.Up2Date
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\obj\Debug\Bai18.exe
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai18\obj\Debug\Bai18.pdb
