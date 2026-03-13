@@ -1,0 +1,7 @@
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai19\bin\Debug\Bai19.exe.config
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai19\bin\Debug\Bai19.exe
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai19\bin\Debug\Bai19.pdb
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai19\obj\Debug\Bai19.csproj.AssemblyReference.cache
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai19\obj\Debug\Bai19.csproj.CoreCompileInputs.cache
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai19\obj\Debug\Bai19.exe
+D:\DAIHOC\Kì-2-2526\C#\BTLINQ\Bai19\obj\Debug\Bai19.pdb
